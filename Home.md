@@ -1,5 +1,5 @@
 # Architecture Diagram 
-![image](https://s3.ap-south-1.amazonaws.com/assignment-diagrams/architecture-diagram.jpeg)
+![image](https://s3.ap-south-1.amazonaws.com/assignment-diagrams/architecture-diagram_1.jpeg)
 
 
 # Design Considerations

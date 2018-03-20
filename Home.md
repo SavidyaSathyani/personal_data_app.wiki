@@ -19,7 +19,7 @@ Express simplifies the process of writing an HTTP server in Node.js and also pro
 Since the application is using NodeJs, JSON format is the ideal solution for handling data in the server. REST APIs also support JSON data transferring via HTTP protocol.
 
 # Scaling the back-end server - Application architecture
-![aws](https://preview.ibb.co/eiJgsx/Blank_Diagram_Page_2_1.png)
+![aws](https://s3.ap-south-1.amazonaws.com/assignment-diagrams/scalling.png)
 
 Since it's required to serve more than one million users it's always better to use cloud based solution. AWS provides a lot of rich features that we can use directly with pay-as-you-go basis.
 
@@ -34,6 +34,6 @@ This is used to reduce the cost of over provisioning.
 
 
 # Cross platform support
-![cross-platform](https://image.ibb.co/j9E7zc/Capture1.png)
+![cross-platform](https://s3.ap-south-1.amazonaws.com/assignment-diagrams/cross-platform.PNG)
 
 Since we developed the application using AngularJS this can be easily used with Electron and Ionic to provide cross platform support.
